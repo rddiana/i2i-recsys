@@ -1,0 +1,11 @@
+cache/
+archive/
+__pycache__/
+*.pyc
+.venv/
+answer.csv
+ranking/answer.csv
+reports/graph.csv
+reports/als.csv
+reports/tower.csv
+reports/ranking.csv
